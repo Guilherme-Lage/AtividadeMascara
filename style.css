@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 1.3rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #1C2529;
+}
+#Titulo{color: white;
+text-align: center;
+margin-top: 8%;
+font-size: 3.7rem;}
+
+form {
+    position: absolute;
+    width: 40%;
+    display: grid;
+    grid-template-columns: 0.5fr 1.5fr;
+    gap: 3%;
+    height: 45vh;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #A1D1B1;
+    padding: 1.5%;
+    text-align: right;
+}
+
+
+input {
+    border-radius: 3px;
+    font-size: 1rem;
+    padding: 1% 2% 1% 2%;
+}
+
+dialog::backdrop {
+    background-color: #1c252996;
+}
+
+dialog {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20%;
+    padding: 2%;
+    position: absolute;
+    text-align: center;
+    color: white;
+    border: 1.5px solid;
+    border-radius: 3px;
+    background-color: #1e4e63;
+}
+
+#botao {
+    grid-column: span 2;
+      background-color: #1C2529;
+      color: white;
+}
+
+#botaofechar {
+    width: 30%;
+    margin: 5%;
+    background-color: white;
+}
